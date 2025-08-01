@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>My Garmin Music Feed</title>
+    <link>https://example.com</link>
+    <description>Offline MP3s via Dropbox</description>
+
+    <item>
+      <title>Asleep at the Wheel</title>
+      <enclosure url="https://www.dropbox.com/scl/fi/vaqdqf6wsl0bj3rc6tbwl/Asleep-at-The-Wheel.mp3?rlkey=iim4djehnhlqdkzzijiqaifjz&amp;st=ul5brxrw&amp;raw=1" type="audio/mpeg" />
+      <guid>asleep1</guid>
+      <pubDate>Wed, 31 Jul 2025 12:00:00 GMT</pubDate>
+    </item>
+
+  </channel>
+</rss>
